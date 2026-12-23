@@ -51,6 +51,7 @@ function 고름(x){폰=x;$('ga').setAttribute('aria-pressed',x=='android');$('ip
 $('ga').onclick=function(){고름('android')};$('ip').onclick=function(){고름('ios')};
 if(/iPhone|iPad|iPod/.test(navigator.userAgent))고름('ios');
 var 온=(new URLSearchParams(location.search).get('from')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,20);
+document.querySelector('#i a').href='https://apps.apple.com/app/apple-store/id6845615542?pt=129968415&ct='+(온||'site')+'&mt=8';
 $('g').onsubmit=function(ev){ev.preventDefault();var m=$('m').value.trim().toLowerCase(),e=$('e');e.textContent='';
 if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(m)){e.textContent='메일 주소를 다시 봐 주세요. 예) dodo@naver.com';$('m').focus();return}
 if(!$('a').checked){e.textContent='동의 칸을 눌러 주셔야 예약할 수 있어요.';$('a').focus();return}
